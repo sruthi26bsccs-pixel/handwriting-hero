@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Handwriting Hero",
+    "slug": "handwriting-hero",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#F4F8FF"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.handwritinghero.app"
+    },
+    "android": {
+      "package": "com.handwritinghero.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#F4F8FF"
+      },
+      "permissions": []
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
